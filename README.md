@@ -4,7 +4,7 @@
 
 I build and test the places where LLM agents touch real tools, data and infrastructure. Based in Pontianak, Indonesia (UTC+7) — working remotely worldwide.
 
-[Portfolio](https://jevon-one.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jevon-naldo-yoshield-1714aa286/) · [Email](mailto:jevon.naldo@gmail.com)
+[Portfolio](https://jevon-one.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jevon-naldo-yoshield/) · [Email](mailto:jevon.naldo@gmail.com)
 
 ---
 
