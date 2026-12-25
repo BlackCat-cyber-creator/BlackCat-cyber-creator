@@ -16,6 +16,18 @@ A self-hosted, guarded red-team workstation for authorized engagements: planner/
 
 `Python` · `Docker` · `PowerShell` · `AGPL-3.0`
 
+### [AgentGuard Lab](https://github.com/BlackCat-cyber-creator/agent-guard-lab) — guardrails and tests for LLM agents
+
+Deterministic guardrails for tool-using LLM agents: tenant-scoped tools, recipient allowlists, single-use human approvals, egress DLP and output redaction — with 41 pytest tests and 4 Semgrep rules covering OWASP LLM02 sensitive information disclosure and LLM06 excessive agency.
+
+`Python` · `Semgrep` · `pytest` · `MIT`
+
+### [ai-red-team-roe](https://github.com/BlackCat-cyber-creator/ai-red-team-roe) — AI red team rules of engagement & scope kit
+
+Rules-of-engagement and scope templates for authorized AI red teaming (LLM apps, agents and MCP servers): a fill-in ROE document, machine-readable `scope.toml` scope files, two worked examples, and a standard-library CLI to validate a scope, render a Markdown ROE summary and print a preflight checklist.
+
+`Python` · `MCP` · `LLM` · `MIT`
+
 ### [VeriLedger / x402-agent-hub-mcp](https://github.com/BlackCat-cyber-creator/x402-agent-hub-mcp) — MCP server & agent skill
 
 Hosted remote MCP server with 21 tools (4 free previews + 17 paid via x402 USDC on Base or a Bearer key): token-security verdicts and honeypot audits, 7-chain EVM reads, SEC EDGAR data and Wikidata enrichment. Listed in the official MCP Registry as `io.github.BlackCat-cyber-creator/x402-agent-hub`.
